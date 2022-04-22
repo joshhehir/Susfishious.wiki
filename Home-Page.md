@@ -8,12 +8,7 @@ Why are the town leaders not taking action? Why is everyone nonchalantly continu
 
 # Index
 ## The Team
-Meet the team behind the game.
-
 ## The Platform
-
 ## The Machinery
-
 ## The Brand Identity and Intended Audience
-
 ## The Schedule
