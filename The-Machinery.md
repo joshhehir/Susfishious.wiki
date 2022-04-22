@@ -16,6 +16,13 @@ Each lure gives a percentage chance of finding specific types of fishes
 ![Types of fish (2)](https://user-images.githubusercontent.com/84751545/164683919-c344cc9a-8eb0-439c-aaea-69b0682f0179.PNG)
 ![Types of fish (3)](https://user-images.githubusercontent.com/84751545/164684102-6426f0f6-7226-4f1c-b1b9-ce0bff212796.PNG)
 
+### Three splash state
+* The three splash states indicate the status of the hook in the water. The states include: idle, active, and nibble.
+* Idle state indicates that there are no fishes nearby or no fishes are attracted to the lure, this visually represented by a consistent slow and low rippling of waves around the hook.
+* Active state indicates that there are fishes nearby and one or more fishes are attracted to the lure. This is visually represented by the bobbing up and down of the hook on the water’s surface, alongside a consistent medium rippling of waves circling the hook.
+* Nibble state indicates that a fish has been caught on the hook, and is ready to be caught. This state is visually represented by the fast consistency of large splashes on the water’s surface.
+
+
 
 ### Items 
 
