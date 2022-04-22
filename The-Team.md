@@ -1,18 +1,19 @@
 ## The Team
 
-Game Designers
-Charles Tchung
-Dillon Padmaperuma
+>Game Designers
 
-Artists
-Kyle Jadraque 
-Zachary Martin
+* Charles Tchung
+* Dillon Padmaperuma
 
-Writer
-Jessica Sutherland
+>Artists
+* Kyle Jadraque 
+* Zachary Martin
+
+>Writer
+* Jessica Sutherland
 
 
-Software Engineers
-Brian Burns
-Dave Nguyen
-Josh Hehir
+>Software Engineers
+* Brian Burns
+* Dave Nguyen
+* Josh Hehir
