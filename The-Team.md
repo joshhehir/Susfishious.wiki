@@ -9,10 +9,10 @@
 * Kyle Jadraque 
 * Zachary Martin
 
->Writer
+>Writer.
 * Jessica Sutherland
 
->Software Engineers
+>Software Engineers.
 * Brian Burns
 * Dave Nguyen
 * Josh Hehir
