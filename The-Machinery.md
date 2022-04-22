@@ -3,8 +3,7 @@
 * Description:
   Lures are used for fishing, and can greatly increase the chance of luring specific species of fishes.
 
-Information subject to change
-
+Information subject to change.
 
 ![Fishing Lures](https://user-images.githubusercontent.com/84751545/164681900-32c72938-67a6-4353-8a98-8508e44448dd.PNG)
 
@@ -42,10 +41,34 @@ Information subject to change
 * During a dialogue interaction, the player’s movement controls are deactivated. And the dialogue interaction controls are activated.
 ### Greeting
 NPC’s will introduce themselves to you
-A dialogue box will open and the npc’s texts will be displayed
+* A dialogue box will open and the npc’s texts will be displayed
 ### Small talk
-Enact a casual conversation with the NPC, they may offer some information relating to themselves, as well as some history relating to the town.
+* Enact a casual conversation with the NPC, they may offer some information relating to themselves, as well as some history relating to the town.
 ### Present item
-On initiation, the player is prompted with a canvas UI of an inventory menu prompting the player to select an item to present. The player to toggle left and right with the keyboard input A and D, and confirm a selection with the keyboard input E.
-The NPC will then present the player with one of three responses: confusion, avoidance, and confession. 
-Confusion results in a template response which informs the player that the NPC does not know of the item.
+* On initiation, the player is prompted with a canvas UI of an inventory menu prompting the player to select an item to present. The player to toggle left and right with the keyboard input A and D, and confirm a selection with the keyboard input E.
+
+* The NPC will then present the player with one of three responses: confusion, avoidance, and confession. 
+
+* Confusion results in a template response which informs the player that the NPC does not know of the item.
+
+* Avoidances result in a template response and reaction which informs the player that the NPC knows of the item, but is unwilling to disclose the information.
+* Confession results in a unique response and reaction whereby the hidden information involving that item is disclosed to the player. This could result in the player obtaining an item(s) to further their story progression.
+
+* Responses and reactions regard both written and visual aspects. For instance, were the NPC to provide an avoidance response, narratively this is to be indicated. And visually, they are to express this feeling.
+
+### Dialogue box
+* When the player is nearby and facing an NPC within a 32 pixel radius, an intractable UI “(E) Talk” will popup besides the NPC allowing the player to choose 4 options of interaction. These 4 Interactions are: greeting, small talk, present item, and interrogation. Only key NPCs will have the interrogation option and present item.
+
+* And these interactions will be presented through UI buttons, controlled by the keyboard inputs: W for up, S for down, and E to confirm selection.
+
+### Interrogation mechanic
+
+* After selecting the interrogation option of interaction, the scene will transition to the interrogation depths room (scene). Within the room, the player is presented a mind-map node system of empty glass globe icons as well as a topic written on the right next to the icon each representing a dialogue topic. This could be considered a level selection menu, and the glass globes icons are presented as levels.
+
+* Interrogation depths room is a separate scene from the overworld which will be presented as a dark and gloomy scene to represent the inside of someone’s mind. And the mind-map’s design is loosely based on a detective’s board of evidence linking to each other with red strings.
+
+
+
+
+
+
