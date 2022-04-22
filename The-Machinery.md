@@ -120,4 +120,18 @@ NPC’s will introduce themselves to you
 ### Fish encyclopedia
 * Presents to the player sets of information on the fish through visuals and texts. The shown visuals is that of a sprite of the fish, while the information includes: fish name, locations this species of fish can be found, short description of the fish, and an integer variable of the number of this fish the player owns. This can be viewed on the right page of the journal after clicking on a fish.
 
-* Fishes are displayed in an inventory layout where each fish as an item is displayed as an interactable button presented as a box which contains the icon and name of the fish. This inventory is displayed on the left page of the journal.
+* Fishes are displayed in an inventory layout where each fish as an item is displayed as an interactable button presented as a box that contains the icon and name of the fish. This inventory is displayed on the left page of the journal.
+
+* The encyclopaedia will only showcase previously caught fishes with its correct sprite and name. While unknown and uncaught fishes are depicted with a dark-grey sprite with a question mark drawn at the centre, and the fish named in string “???”.
+
+* The player’s current fish caught will be displayed at the very top of the journal.
+Two integer variables fishCaught and fishTotal will be displayed as “fishCaught / fishTotal” with a string “of Fishes caught” to the right.
+
+### Evidence notes
+* Takes notes of evidence that could lead to solving a mystery
+
+### Miscellaneous inventory
+* Stores items 
+
+### Missions
+* Keeps track of missions 
