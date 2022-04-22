@@ -69,9 +69,29 @@ NPC’s will introduce themselves to you
 
 * Not every dialogue topic is visibly available to the player when the game begins, but may be unlocked over time through progression in the storyline as well as finding specific clues, visiting specific locations, or enacting a particular interaction.
 
+* The player can toggle between each dialogue topic by utilising the keyboard WASD inputs, select a dialogue by pressing the keyboard input E which will open and showcase to the player a series of unlocked and locked subtopics related to the selected main topic. Which will all be linked by a fishing line.
 
+* Players can replay old subtopics to review their evidence.
 
+* Levels are unlocked by obtaining through storyline progression, interacting with specific NPCs, collecting specific evidence, and exploring specific locations.
 
+* Locked subtopics are still shown in the selection menu, but its name is shown as “???” and is unplayable.
+
+* Then the player could select a sub-topic by holding the keyboard input E for a moment to begin the interrogation mini game.
+
+### Interrogation mini game
+
+* The mini game begins in a dark and suffocating underwater screen where a hook sits atop the centre of the scene. And at the bottom of the screen, a dialogue box showcasing the thought response of the NPC you are interrogating.
+
+* The player will have 5 lives, once all 5 lives have been used the interrogation will end and the subtopic, the level will result in a failed screen.
+
+### NPC question selection phase
+* 2 question bubbles each showcasing a question of a similar topic will emerge and steadily ascend from the bottom of the screen. The player must select a question bubble to ask the NPC’s thoughts by utilising the keyboard input A and D to move left and right and pop one bubble. Then the NPC’s response phase will begin.
+
+### NPC response phase
+* When the player’s hook reaches the red glowing fish swimming located at the bottom of the screen, the hook is then quickly reeled up pulling the fish alongside it. The NPC will present their response(s) to your question. This minigame and response may repeat a few times.
+
+* From completing a subtopic, the player can obtain information in the form of evidence, maps, and texts which may indicate a clue to unlocking the next subtopic level.
 
 
 
