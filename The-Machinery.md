@@ -26,5 +26,6 @@ Can be used to uncover special dialogue, and advance the narrative.
 ### Food list
 
 Part of an interaction with the Bar/Restaurant owner where you can turn fish you catch into food that can eventually lead to clues
+
 ![Food list](https://user-images.githubusercontent.com/84751545/164696708-6fb31de7-0ab6-47ee-b89f-a9aa8e4f7d23.PNG)
 
