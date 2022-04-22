@@ -1,7 +1,7 @@
 # Fishing system
 ### Lures
-Description:
-Lures are used for fishing, and can greatly increase the chance of luring specific species of fishes.
+* Description:
+  Lures are used for fishing, and can greatly increase the chance of luring specific species of fishes.
 
 Information subject to change
 
@@ -10,7 +10,7 @@ Information subject to change
 
 ### Fishing mechanic
 
-Each lure gives a percentage chance of finding specific types of fishes
+* Each lure gives a percentage chance of finding specific types of fishes
 
 ![image](https://user-images.githubusercontent.com/84751545/164683682-13202d52-7871-4a9b-ae40-ea80e6360aaf.png)
 ![Types of fish (2)](https://user-images.githubusercontent.com/84751545/164683919-c344cc9a-8eb0-439c-aaea-69b0682f0179.PNG)
@@ -26,7 +26,8 @@ Each lure gives a percentage chance of finding specific types of fishes
 
 ### Items 
 
-Can be used to uncover special dialogue, and advance the narrative.
+* Can be used to uncover special dialogue, and advance the narrative.
+
 ![Items](https://user-images.githubusercontent.com/84751545/164694278-effeac23-3dd1-46b8-83b9-9b2e20c1a1fc.PNG)
 ![Items (2)](https://user-images.githubusercontent.com/84751545/164695222-1a501c2b-eaa1-431c-84be-77676ab97763.PNG)
 
