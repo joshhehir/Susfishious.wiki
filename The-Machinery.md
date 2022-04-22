@@ -22,6 +22,7 @@ Information subject to change
 * Active state indicates that there are fishes nearby and one or more fishes are attracted to the lure. This is visually represented by the bobbing up and down of the hook on the water’s surface, alongside a consistent medium rippling of waves circling the hook.
 * Nibble state indicates that a fish has been caught on the hook, and is ready to be caught. This state is visually represented by the fast consistency of large splashes on the water’s surface.
 
+![Splash Mechanic](https://user-images.githubusercontent.com/84751545/164701431-56f91a85-31e0-4a58-9851-66c625145ea7.png)
 
 
 ### Items 
@@ -33,7 +34,18 @@ Information subject to change
 
 ### Food list
 
-Part of an interaction with the Bar/Restaurant owner where you can turn fish you catch into food that can eventually lead to clues
+* Part of an interaction system with the Bar/Restaurant owner where you can turn fish you catch into food that can potentially lead to clues
 
 ![Food list](https://user-images.githubusercontent.com/84751545/164696708-6fb31de7-0ab6-47ee-b89f-a9aa8e4f7d23.PNG)
 
+# Dialogue System
+* During a dialogue interaction, the player’s movement controls are deactivated. And the dialogue interaction controls are activated.
+### Greeting
+NPC’s will introduce themselves to you
+A dialogue box will open and the npc’s texts will be displayed
+### Small talk
+Enact a casual conversation with the NPC, they may offer some information relating to themselves, as well as some history relating to the town.
+### Present item
+On initiation, the player is prompted with a canvas UI of an inventory menu prompting the player to select an item to present. The player to toggle left and right with the keyboard input A and D, and confirm a selection with the keyboard input E.
+The NPC will then present the player with one of three responses: confusion, avoidance, and confession. 
+Confusion results in a template response which informs the player that the NPC does not know of the item.
