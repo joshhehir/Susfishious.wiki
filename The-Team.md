@@ -1,4 +1,4 @@
-## The gang that makes the game. Tries to, anyway.
+## The gang that makes the game.
 
 >Game Designers
 
@@ -12,8 +12,8 @@
 >Writer
 * Jessica Sutherland
 
-
 >Software Engineers
 * Brian Burns
 * Dave Nguyen
 * Josh Hehir
+
