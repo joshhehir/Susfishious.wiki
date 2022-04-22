@@ -1,11 +1,11 @@
 ## The gang that makes the game.
 
->Game Designers
+>Game Designers.
 
 * Charles Tchung
 * Dillon Padmaperuma
 
->Artists
+>Artists. These two have settled on pixel art as the style of the game, and everyone seemed to agree with it. Responsible for art assets, both in-game, as well as concepts.
 * Kyle Jadraque 
 * Zachary Martin
 
