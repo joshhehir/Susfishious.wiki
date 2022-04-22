@@ -1,4 +1,4 @@
-## The gang that makes the game.
+## The gang behind the game
 
 >Game Designers.
 
