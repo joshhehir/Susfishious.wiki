@@ -93,5 +93,17 @@ NPC’s will introduce themselves to you
 
 * From completing a subtopic, the player can obtain information in the form of evidence, maps, and texts which may indicate a clue to unlocking the next subtopic level.
 
+# Day and Night system 
+* With the day and night system, the player's engagement with the game would differ, during the day, the player would play normally, explore the world hub, interact with NPCs, and move around in a boat in the lake. However during the night, players will be heavily limited in their view of the town, aswell with moving at night, since it would be hard to see further.  Furthermore, some missions would only be available at night, with players also gaining the ability to sneak into areas they are not allowed to access during the day.
+
+### Bar/restaurant
+* A location that differs slightly in function in day or night, but serves as a place where additional information can be obtained from the patrons or the bartender. (Subject to change)
+
+### Bartender
+A character who gives information for fish 
+
+
+
+
 
 
