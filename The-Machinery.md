@@ -61,7 +61,7 @@ NPC’s will introduce themselves to you
 
 * And these interactions will be presented through UI buttons, controlled by the keyboard inputs: W for up, S for down, and E to confirm selection.
 
-### Interrogation mechanic
+## Interrogation mechanic
 
 * After selecting the interrogation option of interaction, the scene will transition to the interrogation depths room (scene). Within the room, the player is presented a mind-map node system of empty glass globe icons as well as a topic written on the right next to the icon each representing a dialogue topic. This could be considered a level selection menu, and the glass globes icons are presented as levels.
 
