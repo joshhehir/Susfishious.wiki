@@ -67,6 +67,9 @@ NPC’s will introduce themselves to you
 
 * Interrogation depths room is a separate scene from the overworld which will be presented as a dark and gloomy scene to represent the inside of someone’s mind. And the mind-map’s design is loosely based on a detective’s board of evidence linking to each other with red strings.
 
+* Not every dialogue topic is visibly available to the player when the game begins, but may be unlocked over time through progression in the storyline as well as finding specific clues, visiting specific locations, or enacting a particular interaction.
+
+
 
 
 
