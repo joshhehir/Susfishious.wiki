@@ -1,4 +1,4 @@
-## The Team
+## The gang that makes the game. Tries to, anyway.
 
 >Game Designers
 
