@@ -7,13 +7,13 @@ Welcome to the Susficious wiki!
 Why are the town leaders not taking action? Why is everyone nonchalantly continuing on, like there’s nothing wrong? Susfishious is a mystery game that has you uncover it all!
 
 ## Index
-The Team
+#The Team
 Meet the team
 
-The Platform
+#The Platform
 
-The Machinery
+#The Machinery
 
-The Brand Identity and Intended Audience
+#The Brand Identity and Intended Audience
 
-The Schedule
+#The Schedule
