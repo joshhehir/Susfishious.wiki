@@ -19,6 +19,10 @@ Each lure gives a percentage chance of finding specific types of fishes
 
 ## Items 
 
-Can be used to uncover special dialogue, and advance the narrative
+Can be used to uncover special dialogue, and advance the narrative.
 ![Items](https://user-images.githubusercontent.com/84751545/164694278-effeac23-3dd1-46b8-83b9-9b2e20c1a1fc.PNG)
+![Items (2)](https://user-images.githubusercontent.com/84751545/164695222-1a501c2b-eaa1-431c-84be-77676ab97763.PNG)
+
+## Food list
+![Food list](https://user-images.githubusercontent.com/84751545/164696708-6fb31de7-0ab6-47ee-b89f-a9aa8e4f7d23.PNG)
 
