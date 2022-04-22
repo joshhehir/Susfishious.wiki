@@ -6,8 +6,9 @@ Welcome to the Susficious wiki!
 
 Why are the town leaders not taking action? Why is everyone nonchalantly continuing on, like there’s nothing wrong? Susfishious is a mystery game that has you uncover it all!
 
-# Index
+## Index
 The Team
+Meet the team
 
 The Platform
 
