@@ -1,0 +1,24 @@
+### Draft of level design
+
+Draft of the top half of the town.
+
+![Map](https://user-images.githubusercontent.com/84751545/164845560-c2449e2a-6fd6-4d97-bbea-382300325149.jpg)
+
+Draft of the bottom half of the towm.
+
+![Map2](https://user-images.githubusercontent.com/84751545/164846084-8afa460c-2945-4164-8e54-04ef2962a9eb.jpg)
+
+Draft of the game map
+
+![World Map](https://user-images.githubusercontent.com/84751545/164851631-8db42147-1e07-4d9b-8dcd-a227ca285676.png)
+
+### Concept art made for the game
+
+Initial concept of town
+
+![even larger area](https://user-images.githubusercontent.com/84751545/164860854-8781ef87-a848-4e14-be5f-3827e0d621a2.png)
+
+Another Initial concept of town
+
+![area1](https://user-images.githubusercontent.com/84751545/164856194-1d4c6e15-a5c7-4584-9da3-4ba1242d316c.png)
+
