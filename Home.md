@@ -9,8 +9,4 @@ Why are the town leaders not taking action? Why is everyone nonchalantly continu
 Please remember that the game is a work in progress, so the information on this wiki might also change.
 
 ## Index
-### The Team
-### The Platform
-### The Machinery
-### The Brand Identity and Intended Audience
-### The Schedule
+(Just use the panel on the right)
