@@ -1,4 +1,4 @@
-Welcome to the Susficious wiki!
+# Welcome to the Susficious wiki!
 
 
 
@@ -8,9 +8,9 @@ Why are the town leaders not taking action? Why is everyone nonchalantly continu
 
 Please remember that the game is a work in progress, so the information on this wiki might also change.
 
-# Index
-## The Team
-## The Platform
-## The Machinery
-## The Brand Identity and Intended Audience
-## The Schedule
+## Index
+### The Team
+### The Platform
+### The Machinery
+### The Brand Identity and Intended Audience
+### The Schedule
