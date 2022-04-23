@@ -1,4 +1,18 @@
-Here is a link to our Product Positioning Document
+### What makes our game unique?
+* Susficious blends traditional fishing into a mystery investigation, while still keeping a relaxing atmosphere at times.
+
+Concepts and emotions we would like to associate with the brand/product:
+* Accomplishment 
+* Relaxation
+* Sorrow 
+* Satisfaction
+* Collection 
+
+
+Our game targets players who enjoy uncovering mysteries, as well as the chill experience of going fishing. Our pixel art style also has an appeal towards an older generation of players.
+
+
+Here is a link to our Product Positioning Document that may have additional details
 
 https://docs.google.com/document/d/16R-pS-4637jDfhzHi4hsfTX_02rId57sKs9x61oh4ig/edit
 
