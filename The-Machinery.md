@@ -1,11 +1,12 @@
-This is a link to a spreadsheet that compiles potential mechanics of the game, while also keeping a score that determines if each mechanic should be added into the game
+This is a link to a spreadsheet that compiles potential mechanics of the game, while also keeping a score that determines if each mechanic should be added into the game.
 https://docs.google.com/spreadsheets/d/1GJj_zJ37iawApHJqmyxFYBTxgxpVsK3BQM9kyfMwzso/edit#gid=0
+
 Please don't edit it unless you are part of our team.
 
 # Fishing system
 ### Lures
 * Description:
-  Lures are used for fishing, and can greatly increase the chance of luring specific species of fishes.
+  Lures are used for fishing, and can greatly increase the chance of luring specific species of fish.
 
 Information subject to change.
 
