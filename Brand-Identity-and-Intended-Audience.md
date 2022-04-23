@@ -8,6 +8,7 @@ Concepts and emotions we would like to associate with the brand/product:
 * Satisfaction
 * Collection 
 
+### Target audience
 
 Our game targets players who enjoy uncovering mysteries, as well as the chill experience of going fishing. Our pixel art style also has an appeal towards an older generation of players.
 
