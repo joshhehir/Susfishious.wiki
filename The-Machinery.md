@@ -1,3 +1,6 @@
+![Distilled_Games_Logo_(Original_Size)](https://user-images.githubusercontent.com/84751545/164893493-bbab6f68-c3fb-4df0-a8be-ffdd741e9f1c.png)
+
+
 This is a link to a spreadsheet that compiles potential mechanics of the game, while also keeping a score that determines if each mechanic should be added into the game.
 https://docs.google.com/spreadsheets/d/1GJj_zJ37iawApHJqmyxFYBTxgxpVsK3BQM9kyfMwzso/edit#gid=0
 
