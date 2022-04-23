@@ -1,3 +1,6 @@
+
+![Distilled_Games_Logo_(Original_Size)](https://user-images.githubusercontent.com/84751545/164893428-45267d37-4c53-4f5c-9e97-78a568948333.png)
+
 ### What makes our game unique?
 * Susficious blends traditional fishing into a mystery investigation, while still keeping a relaxing atmosphere at times.
 
