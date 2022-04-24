@@ -28,6 +28,11 @@ Information subject to change.
 
 ![Splash Mechanic](https://user-images.githubusercontent.com/84751545/164701431-56f91a85-31e0-4a58-9851-66c625145ea7.png)
 
+### Rhythm minigame
+* Upon enacting the catching step, the player is challenged to a rhythm minigame in their attempt to catch the fish.
+* 
+![image](https://user-images.githubusercontent.com/15475989/164967980-ab3a8e79-e4e9-4fe4-a6f5-76aba6db35d7.png)
+
 
 ### Items 
 
