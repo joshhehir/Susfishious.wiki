@@ -22,3 +22,10 @@ Another Initial concept of town
 
 ![area1](https://user-images.githubusercontent.com/84751545/164856194-1d4c6e15-a5c7-4584-9da3-4ba1242d316c.png)
 
+Visuals for reactions, confessions, confusion and avoidance
+![image](https://user-images.githubusercontent.com/73223309/164968305-6a837ae8-797c-44c3-b9e1-2a98616cd5fa.png)
+![image](https://user-images.githubusercontent.com/73223309/164968313-e0499c4c-2a9f-4ae4-bae4-bf86f716ea20.png)
+![image](https://user-images.githubusercontent.com/73223309/164968319-6ce0a038-7fae-4cf8-8eaf-5a75437ef596.png)
+
+
+
