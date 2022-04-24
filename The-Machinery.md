@@ -117,9 +117,6 @@ NPC’s will introduce themselves to you
 * Provides the ability to cook unique dishes, each with their own corresponding uses and interactions.
 
 # Map system - (Possibly not needed)
-### World map
-* Viewable at any time
-
 ### Mini map
 * Mini Map UI that shows the player's current location
 
