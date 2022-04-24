@@ -56,4 +56,8 @@ Early Sprite Work
 
 ![Bait_5](https://user-images.githubusercontent.com/103088068/164971026-bc573b83-41a2-4b67-99a3-6cf871acf260.png)
 
+![Bartender](https://user-images.githubusercontent.com/84751545/164971238-cc0775cf-d87d-4fb0-9e40-7d27d1871d54.png)
 
+![mayorportraitolder PNG](https://user-images.githubusercontent.com/84751545/164971242-8a047de2-2a05-4c08-a6c6-75a437262a5a.png)
+
+![playercharacter 2 0 thin](https://user-images.githubusercontent.com/84751545/164971397-6e916036-3ea0-4d31-a525-95382f807c50.png)
