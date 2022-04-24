@@ -4,7 +4,7 @@ Draft of the top half of the town.
 
 ![Map](https://user-images.githubusercontent.com/84751545/164845560-c2449e2a-6fd6-4d97-bbea-382300325149.jpg)
 
-Draft of the bottom half of the towm.
+Draft of the bottom half of the town.
 
 ![Map2](https://user-images.githubusercontent.com/84751545/164846084-8afa460c-2945-4164-8e54-04ef2962a9eb.jpg)
 
