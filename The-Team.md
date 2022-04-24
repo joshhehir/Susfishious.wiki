@@ -25,3 +25,8 @@ Works closely with the game designers
 * Dave Nguyen
 * Josh Hehir
 
+### Musician
+
+Emery will be behind the sound and music for our game. 
+* Emery Barker
+
