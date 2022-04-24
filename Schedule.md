@@ -6,6 +6,6 @@ Here are links to a Trello board we use to organise ourselves, as well as a gant
  https://trello.com/invite/b/31I1Xh0c/601956b2953abeb4fa5834118a33d757/games-capstone-2022
 
 ### Gantt Chart:
-https://docs.google.com/spreadsheets/d/1y28hQv_sMeRysYsKZ5240foQNeAiNEBUiVBGW6Xsluo/edit#gid=0
+https://docs.google.com/spreadsheets/d/1y28hQv_sMeRysYsKZ5240foQNeAiNEBUiVBGW6Xsluo/edit?usp=sharing
 
 Again, please don't edit it if you are not part of the team.
