@@ -13,6 +13,8 @@ Concepts and emotions we would like to associate with the brand/product:
 
 Our game targets players who enjoy uncovering mysteries, as well as the chill experience of going fishing. 
 
+In surveys targeting people who play games, it was found that a significant amount play games seeking stress relief and/or relaxation
+
 Our pixel art style also has an appeal towards an older generation of players.
 
 Here is a link to our Product Positioning Document with additional details you may be interested in.
