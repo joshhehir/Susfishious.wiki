@@ -119,6 +119,7 @@ NPC’s will introduce themselves to you
 # Map system - (Possibly not needed)
 ### Mini map
 * Mini Map UI that shows the player's current location
+* World map can be viewed in full screen mode which may display the locations names, landmarks, and fishes that can be found on certain areas of the lakes.
 
 ### Waypoints
 * Waypoints allow the player to teleport from one point to another by opening up the map, selecting an unlocked waypoint to, and confirmation teleportation.
