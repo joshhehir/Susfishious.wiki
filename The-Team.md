@@ -1,5 +1,3 @@
-![Distilled_Games_Logo_(Original_Size)](https://user-images.githubusercontent.com/84751545/164893619-74cb4c7a-91a7-4a30-a4d2-99c894dbb059.png)
-
 ## The gang behind the game
 
 ### Game Designers
