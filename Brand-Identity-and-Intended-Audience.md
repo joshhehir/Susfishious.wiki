@@ -21,6 +21,12 @@ Here is a link to our Product Positioning Document with additional details you m
 
 https://docs.google.com/document/d/16R-pS-4637jDfhzHi4hsfTX_02rId57sKs9x61oh4ig/edit
 
+Target audience research: People who play games to relax:
+
+* https://www.comfysacks.com/most-stressful-video-games
+
+* https://www.thestatesman.com/lifestyle/80-people-play-online-games-relax-survey-1502567999.html
+
 ### Research on audience subsection: Anglers
 
 Fishing is quite popular as a pasttime, with 23 million fishing trips a year just in Australia in 2017, and 50.1 million people who went fishing at least once in the U.S in 2019.
