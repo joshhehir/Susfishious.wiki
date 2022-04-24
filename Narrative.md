@@ -1,5 +1,5 @@
 
-Susfishious’ is a mystery investigation role playing game (RPG) where something
+'Susfishious' is a mystery investigation role playing game (RPG) where something
 strange is happening to the fish in a small town’s local water system. They have all
 mutated into bizarre abominations, with no clear cause or reason.
 
