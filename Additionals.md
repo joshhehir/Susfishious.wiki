@@ -35,6 +35,14 @@ Concept of player interaction
 ![image](https://user-images.githubusercontent.com/73223309/164968601-dfee73c9-23e9-40ad-8e72-5e37de592857.png)
 ![image](https://user-images.githubusercontent.com/73223309/164968609-c50b06b5-cfbe-45c2-857d-c96cf3eed8dc.png)
 
+Fishing Mechanic concept 
+![image](https://user-images.githubusercontent.com/73223309/164969309-1a62a91a-070b-4658-9326-9d9ea09c1912.png)
+![image](https://user-images.githubusercontent.com/73223309/164969310-ed14096c-8b61-48f6-baf1-14b3bdc8f5b1.png)
+![image](https://user-images.githubusercontent.com/73223309/164969318-1ff8651b-1ed9-4482-8ef3-730faaf94682.png)
+![image](https://user-images.githubusercontent.com/73223309/164969324-4f61a158-a9d7-4ce2-be64-988ca8b0c92d.png)
+![image](https://user-images.githubusercontent.com/73223309/164969344-66bdbfa8-9642-4eab-b56b-55074565cdaf.png)
+
+
 
 
 
