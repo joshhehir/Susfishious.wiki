@@ -1,5 +1,3 @@
-![Distilled_Games_Logo_(Original_Size)](https://user-images.githubusercontent.com/84751545/164893481-7c5e34d6-b55e-42d1-a067-cfed821a032d.png)
-
 Here are links to a Trello board we use to organise ourselves, as well as a gantt chart.
 
 ### Link to Trello:
