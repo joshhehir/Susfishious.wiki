@@ -46,5 +46,15 @@ Early Sprite Work
 
 ![Fish_1](https://user-images.githubusercontent.com/103088068/164970585-c83e76a7-935a-49bd-9c03-156d5709661f.png)
 
+![Fish_2_V2](https://user-images.githubusercontent.com/103088068/164970723-5f0e8567-49a9-45e1-b277-aaafad009099.png)
+
+![Fish_3_V3](https://user-images.githubusercontent.com/103088068/164970729-f6255461-699b-469d-a012-cdf30c3bb846.png)
+
+![Fish_4_V3](https://user-images.githubusercontent.com/103088068/164970733-bf92d258-9287-46b5-bfe9-2d893be763df.png)
+
+![Fish_5](https://user-images.githubusercontent.com/103088068/164970736-7f0882a7-a3a8-4c89-98f3-dfed99bdf67c.png)
+
+![Fish_6](https://user-images.githubusercontent.com/103088068/164970739-69bfafb4-288c-47ca-9f1f-1d8fe7e6c1ac.png)
+
 
 
