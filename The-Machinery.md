@@ -13,9 +13,10 @@ Information subject to change.
 ![Fishing Lures](https://user-images.githubusercontent.com/84751545/164681900-32c72938-67a6-4353-8a98-8508e44448dd.PNG)
 
 ### Fishing mechanic
+* To initiate the fishing state, the player avatar must be facing a water source less than 32 pixels away. When conditions are met, upon pressing the keyboard input E button, the player is prompted to select a lure to fish with. Utilizing the keyboard input A and D to toggle, and hold E to confirm selection.
 
 * Each lure gives a percentage chance of finding specific types of fishes
-
+![image](https://user-images.githubusercontent.com/15475989/164968740-e111c1e5-7528-4762-b489-d5a1f5417fe6.png)
 ![image](https://user-images.githubusercontent.com/84751545/164683682-13202d52-7871-4a9b-ae40-ea80e6360aaf.png)
 ![Types of fish (2)](https://user-images.githubusercontent.com/84751545/164683919-c344cc9a-8eb0-439c-aaea-69b0682f0179.PNG)
 ![Types of fish (3)](https://user-images.githubusercontent.com/84751545/164684102-6426f0f6-7226-4f1c-b1b9-ce0bff212796.PNG)
@@ -144,7 +145,8 @@ Two integer variables fishCaught and fishTotal will be displayed as “fishCaugh
 * Takes notes of evidence that could lead to solving a mystery
 
 ### Miscellaneous inventory
-* Stores items 
+* Stores items such as cooked food, maps, and other event or story items.
 
-### Missions
-* Keeps track of missions 
+### Missions menu
+* Story missions and other missions are listed within the missions menu that can be accessed through the journal.
+* Missions menu keep track of all currently in progress missions in which the player can revisit.
