@@ -4,7 +4,7 @@
 
 We are Distilled Games, the people behind Susficious.
 
-![Susfishious_Logo_(Smaller)](https://user-images.githubusercontent.com/84751545/164968821-c768e770-568c-4d19-89db-cfde0c39c7af.png)
+![Susfishious_Logo_(450x450)](https://user-images.githubusercontent.com/84751545/164972156-668979ef-166c-4410-9167-550bd9c2152b.png)
 
 Susfishious is a mystery investigation role playing game (RPG) where something strange is happening to the fish in a small town’s local water system. They have all mutated into bizarre abominations, with no clear cause or reason.
 
