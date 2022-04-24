@@ -30,8 +30,10 @@ Information subject to change.
 
 ### Rhythm minigame
 * Upon enacting the catching step, the player is challenged to a rhythm minigame in their attempt to catch the fish.
-* 
+* The rhythm minigame involves the series of timing button presses to the overlapping of music nodes. And each time, a particular music note is played.
+* All fishes have a set series of music nodes that construct a melody, but only special fishes that correlate to the story have unique melodies.
 ![image](https://user-images.githubusercontent.com/15475989/164967980-ab3a8e79-e4e9-4fe4-a6f5-76aba6db35d7.png)
+
 
 
 ### Items 
