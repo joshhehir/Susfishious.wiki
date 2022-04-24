@@ -110,7 +110,8 @@ NPC’s will introduce themselves to you
 * A location that differs slightly in function in day or night, but serves as a place where additional information can be obtained from the patrons or the bartender. (Subject to change)
 
 ### Bartender
-* A character who gives information for fish (Subject to change)
+* An interactable NPC that can provide the player with crucial guidance in exchange for items.
+* Provides the ability to cook unique dishes, each with their own corresponding uses and interactions.
 
 # Map system - (Possibly not needed)
 ### World map
@@ -127,7 +128,7 @@ NPC’s will introduce themselves to you
 # Journal system
 * The journal’s UI and functions will adopt that of a traditional journal. For instance, book marks will be used as interactive button UIs, and the act of flipping pages as a function, is simulated by the clicking of the right and left borders of the journal.
 
-### Fish encyclopedia
+### Fish encyclopaedia
 * Presents to the player sets of information on the fish through visuals and texts. The shown visuals is that of a sprite of the fish, while the information includes: fish name, locations this species of fish can be found, short description of the fish, and an integer variable of the number of this fish the player owns. This can be viewed on the right page of the journal after clicking on a fish.
 
 * Fishes are displayed in an inventory layout where each fish as an item is displayed as an interactable button presented as a box that contains the icon and name of the fish. This inventory is displayed on the left page of the journal.
