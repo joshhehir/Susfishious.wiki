@@ -8,4 +8,3 @@ Here are links to a Trello board we use to organise ourselves, as well as a gant
 ### Gantt Chart:
 https://docs.google.com/spreadsheets/d/1y28hQv_sMeRysYsKZ5240foQNeAiNEBUiVBGW6Xsluo/edit?usp=sharing
 
-Again, please don't edit it if you are not part of the team.
