@@ -23,7 +23,7 @@ Here is a link to our Product Positioning Document with additional details you m
 
 https://docs.google.com/document/d/16R-pS-4637jDfhzHi4hsfTX_02rId57sKs9x61oh4ig/edit?usp=sharing
 
-### Research on target audience: Anglers
+### Research on audience subsection: Anglers
 
 * Recreational fishing in Australia
 https://ozfish.org.au/wp-content/uploads/2017/05/Recreational-Fishers-in-Australia-a-social-snapshot-sml.pdf
