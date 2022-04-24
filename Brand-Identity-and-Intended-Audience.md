@@ -21,6 +21,6 @@ Our pixel art style also has an appeal towards an older generation of players.
 
 Here is a link to our Product Positioning Document with additional details you may be interested in.
 
-https://docs.google.com/document/d/16R-pS-4637jDfhzHi4hsfTX_02rId57sKs9x61oh4ig/edit
+https://docs.google.com/document/d/16R-pS-4637jDfhzHi4hsfTX_02rId57sKs9x61oh4ig/edit?usp=sharing
 
 Please don't edit it.
