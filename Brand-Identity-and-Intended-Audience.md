@@ -13,17 +13,17 @@ Concepts and emotions we would like to associate with the brand/product:
 
 Our game targets players who enjoy uncovering mysteries, as well as the chill experience of going fishing. 
 
-Fishing is quite popular as a pasttime, with 23 million fishing trips a year just in Australia in 2017, and 50.1 million people who went fishing at least once in the U.S in 2019.
-
-
 Our pixel art style also has an appeal towards an older generation of players.
 
+Fishing is quite popular as a pasttime, with 23 million fishing trips a year just in Australia in 2017, and 50.1 million people who went fishing at least once in the U.S in 2019.
 
 Here is a link to our Product Positioning Document with additional details you may be interested in.
 
 https://docs.google.com/document/d/16R-pS-4637jDfhzHi4hsfTX_02rId57sKs9x61oh4ig/edit?usp=sharing
 
 ### Research on audience subsection: Anglers
+
+Fishing is quite popular as a pasttime, with 23 million fishing trips a year just in Australia in 2017, and 50.1 million people who went fishing at least once in the U.S in 2019.
 
 * Recreational fishing in Australia
 https://ozfish.org.au/wp-content/uploads/2017/05/Recreational-Fishers-in-Australia-a-social-snapshot-sml.pdf
