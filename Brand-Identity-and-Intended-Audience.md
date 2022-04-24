@@ -25,6 +25,8 @@ https://docs.google.com/document/d/16R-pS-4637jDfhzHi4hsfTX_02rId57sKs9x61oh4ig/
 
 Fishing is quite popular as a pasttime, with 23 million fishing trips a year just in Australia in 2017, and 50.1 million people who went fishing at least once in the U.S in 2019.
 
+Although it is not the target audience, there are a significant enough amount of people who do recreational fishing that the overlap may be enough to discuss.
+
 * Recreational fishing in Australia
 https://ozfish.org.au/wp-content/uploads/2017/05/Recreational-Fishers-in-Australia-a-social-snapshot-sml.pdf
 
