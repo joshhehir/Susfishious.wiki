@@ -50,5 +50,10 @@ Early Sprite Work
 
 ![Fish_5](https://user-images.githubusercontent.com/103088068/164970736-7f0882a7-a3a8-4c89-98f3-dfed99bdf67c.png) ![Fish_6](https://user-images.githubusercontent.com/103088068/164970739-69bfafb4-288c-47ca-9f1f-1d8fe7e6c1ac.png)
 
+![Bait_1](https://user-images.githubusercontent.com/103088068/164970989-7c422847-66a2-4e07-acef-9fa8e86c88ed.png) ![Bait_2_V2](https://user-images.githubusercontent.com/103088068/164970997-92f0880b-29b3-49c4-910d-af03f8d4f1d7.png)
+
+![Bait_3](https://user-images.githubusercontent.com/103088068/164971015-3afee739-b595-45fa-9818-1f9f59163a5b.png) ![Bait_4](https://user-images.githubusercontent.com/103088068/164971018-213c741c-c789-4fbb-8194-c9ef4eaded4c.png)
+
+![Bait_5](https://user-images.githubusercontent.com/103088068/164971026-bc573b83-41a2-4b67-99a3-6cf871acf260.png)
 
 
