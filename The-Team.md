@@ -20,7 +20,7 @@ Drives the narrative of the game.
 
 ### Software Engineers
 
-Works closely with the game designers 
+Works closely with the game designers, and also makes sure things work in the game
 * Brian Burns
 * Dave Nguyen
 * Josh Hehir
