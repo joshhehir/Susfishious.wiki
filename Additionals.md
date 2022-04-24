@@ -1,5 +1,3 @@
-![Distilled_Games_Logo_(Original_Size)](https://user-images.githubusercontent.com/84751545/164893379-3917f280-0010-4017-9961-14e25b6a4610.png)
-
 ### Draft of level design
 
 Draft of the top half of the town.
